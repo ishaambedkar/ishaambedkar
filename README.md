@@ -49,6 +49,17 @@
 - Analyzed funding and revenue relationships.
 - Generated business insights from startup data.
 
+### 🛒 ShopIndia Sales Insights – Python (EDA)
+
+- Analyzed 2 years of e-commerce sales data to identify business trends and patterns.
+- Performed Exploratory Data Analysis (EDA) using Python.
+- Used Pandas and NumPy for data cleaning, preprocessing and manipulation.
+- Identified sales trends, customer purchasing patterns and business performance.
+- Created visualizations using Matplotlib and Seaborn.
+- Generated actionable business insights to support data-driven decision-making.
+
+**Tools & Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
+
 ### 🛡️ Cyber Fraud in India – Excel
 
 - Analyzed 20,000+ cyber-fraud records.
